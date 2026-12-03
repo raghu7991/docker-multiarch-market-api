@@ -55,7 +55,7 @@ curl -s localhost:5060/tools
 ## Roadmap
 
 - [x] Step 1: reproduce the hidden wrong-architecture binary bug
-- [ ] Step 2: fix with `TARGETARCH` + checksum verification, build and push both architectures
+- [x] Step 2: fix with `TARGETARCH` + checksum verification, build and push both architectures
 - [ ] Step 3: speed up emulated builds with a registry build cache
 - [ ] Step 4: run a mixed fleet (amd64 + arm64 replicas) behind nginx
 - [ ] Step 5: incident drills and recap
